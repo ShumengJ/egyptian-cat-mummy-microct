@@ -7,7 +7,7 @@
 <sup>\*</sup> Corresponding author: Natalie Reznikov  
 Repository contact: Shumeng Jia
 
-*Companion repository for a manuscript prepared for the* **Journal of the Royal Society Interface**
+*Companion repository for a manuscript prepared for* **Royal Society Open Science**
 
 <details>
 <summary><b>Affiliations</b></summary>
