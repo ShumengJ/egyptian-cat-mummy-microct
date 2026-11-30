@@ -2,7 +2,7 @@
 
 # The life and afterlife of an ancient Egyptian cat reconstructed by µCT
 
-**Alexandre V. Demers-Potvin<sup>1</sup>, Shumeng Jia<sup>1</sup>, Maris Schneider<sup>2,3</sup>, Antonios Giakoumis<sup>4</sup>, Seyedmahdi Hosseinitabatabaei<sup>1</sup>, Teagan Chow<sup>5</sup>, Isa Shafique<sup>4</sup>, Mazen Asali<sup>6</sup>, Vladimir Brailovski<sup>7</sup>, Anthony Howell<sup>8</sup>, Annie Lussier<sup>9</sup>, Nicholas Piche<sup>7</sup>, Benjamin Provencher<sup>10</sup>, Andrew J. Nelson<sup>2</sup>, Natalie Reznikov<sup>1,</sup><sup>11</sup>**
+**Alexandre V. Demers-Potvin<sup>1</sup>, Shumeng Jia<sup>1</sup>, Maris Schneider<sup>2,3</sup>, Antonios Giakoumis<sup>4</sup>, Seyedmahdi Hosseinitabatabaei<sup>1</sup>, Teagan Chow<sup>5</sup>, Isa Shafique<sup>4</sup>, Mazen Asali<sup>6</sup>, Vladimir Brailovski<sup>7</sup>, Anthony Howell<sup>8</sup>, Annie Lussier<sup>9</sup>, Nicholas Piché<sup>7</sup>, Benjamin Provencher<sup>10</sup>, Andrew J. Nelson<sup>2</sup>, Natalie Reznikov<sup>1,</sup><sup>11</sup>**
 
 <sup>\*</sup> Corresponding author: Natalie Reznikov  
 Repository contact: Shumeng Jia
@@ -106,6 +106,6 @@ See [supplementary-text.md](supplementary-text.md) for the scientific rationale,
 
 If you use this material, please cite the article:
 
-> Demers-Potvin, A. V., Jia, S., Schneider, M., Giakoumis, A., Hosseinitabatabaei, S., Chow, T., Shafique, I., Asali, M., Brailovski, V., Howell, A., Lussier, A., Nelson, A. J., & Reznikov, N. *The life and afterlife of an ancient Egyptian cat reconstructed by µCT*. Manuscript in review at *Royal Society Open Science*.
+> Demers-Potvin, A. V., Jia, S., Schneider, M., Giakoumis, A., Hosseinitabatabaei, S., Chow, T., Shafique, I., Asali, M., Brailovski, V., Howell, A., Lussier, A., Piché, N., Provencher, B., Nelson, A. J., & Reznikov, N. *The life and afterlife of an ancient Egyptian cat reconstructed by µCT*. Manuscript in review at *Royal Society Open Science*: RSOS-262954.
 
 > <sub><i>Citation placeholder — replace the manuscript citation with the final year, volume, pages or article number, and DOI after publication.</i></sub>
